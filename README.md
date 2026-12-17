@@ -1,8 +1,8 @@
 # readme-restyle-skill
 
-A Claude Code skill that starts a project README, then restyles it into a showcase or plain layout when the project is ready.
+A Claude Code skill that writes a first README for a project and later restyles it into a showcase or plain layout.
 
-**Status:** concept, not built yet. This README is a first pass and will be revised.
+**Status:** v1 implementation.
 
 ## The problem
 
@@ -12,17 +12,40 @@ READMEs are often written at the last minute, for the author and not for the rea
 
 The skill runs in two moments.
 
-1. **Project start.** The user asks for a basic README. The skill reads the repo and writes a short starting README.
-2. **Project end.** The user picks a style, and the skill rewrites the existing README in that style. It asks before replacing the old file.
-   - **Style 1, showcase:** for projects with a logo and/or demo. Logo or banner at the top, screenshot or GIF, a short pitch, then quick start. Based on repos like `gofiber/fiber` and `commaai/openpilot`.
+1. **Project start.** Ask for a basic README. The skill reads the repo and writes a short starting README.
+2. **Project end.** Ask to restyle the README and pick a style. The skill rewrites the existing README and asks before replacing the file.
+   - **Style 1, showcase:** for projects with a logo and/or demo. Banner or logo at top, badges, screenshot or GIF, quick start. Based on repos like `gofiber/fiber` and `commaai/openpilot`.
    - **Style 2, plain:** for projects with no demo. Text-first, no hero image. Based on repos like `openai/plugins` and `obra/superpowers`.
 
-Rules for both styles:
+Both styles:
 
-- Write for the reader, not the author. Assume the reader just found the repo.
-- Check the repo to verify every claim. Do not guess commands, flags, or features.
+- Write for the reader, not the author.
+- Check the repo to verify every claim.
 - Use short, simple sentences.
-- Name the package manager in the install section. If installing it is one short line (`uv`), show the command inline. If it is long (`npm`), link to the official installation docs.
+- Name the package manager in the install section. If installing it is one short line (`uv`), show the command inline. If it is long (`npm`), link to the official install docs.
+
+## Install
+
+Link the skill into your Claude Code skills folder:
+
+```sh
+ln -s ~/Projects/readme-restyle-skill ~/.claude/skills/readme-restyle-skill
+```
+
+## Usage
+
+Ask Claude Code for a README and say what you want:
+
+- "Write a basic README for this project."
+- "Restyle the README with style 1."
+- "Restyle the README with style 2."
+
+## What's inside
+
+- `SKILL.md`: modes, rules, and final checks.
+- `references/style-1-showcase.md`: layout for projects with a logo and/or demo.
+- `references/style-2-plain.md`: layout for text-first projects.
+- `references/package-managers.md`: install steps and official links for common package managers.
 
 ## Scope
 
@@ -40,7 +63,7 @@ Out:
 - Documentation websites.
 - Translating READMEs.
 
-## Planned stack
+## Stack
 
 - A Claude Code skill: `SKILL.md` plus reference files, installed globally at `~/.claude/skills/readme-restyle-skill/`.
 - Markdown only. No runtime dependencies.
