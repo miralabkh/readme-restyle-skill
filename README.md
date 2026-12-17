@@ -26,10 +26,10 @@ Both styles:
 
 ## Install
 
-Link the skill into your Claude Code skills folder:
+Clone the repo into your Claude Code skills folder:
 
 ```sh
-ln -s ~/Projects/readme-restyle-skill ~/.claude/skills/readme-restyle-skill
+git clone https://github.com/MiraLabKH/readme-restyle-skill ~/.claude/skills/readme-restyle-skill
 ```
 
 ## Usage
