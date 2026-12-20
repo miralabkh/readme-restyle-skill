@@ -43,7 +43,7 @@ When the user wants to restyle, rewrite, or finish a README:
 2. Pick the style. If the user already said style 1 or style 2, use it. Otherwise ask:
    - **Style 1, showcase:** for a project with a logo and/or a demo (screenshot, GIF, video). Layout in `references/style-1-showcase.md`.
    - **Style 2, plain:** for a project with no demo. Text-first layout in `references/style-2-plain.md`.
-3. For style 1, confirm the assets exist in the repo (or are already linked in the old README). If there is no logo and no demo, tell the user what is missing. Do not invent images or hotlink unrelated ones. Offer style 2 instead.
+3. For style 1, confirm the assets exist in the repo (or are already linked in the old README). If there is no logo and no demo, tell the user what is missing. Do not invent images or hotlink unrelated ones. Offer style 2 instead. If the logo already contains the project name (for example a wordmark logo), ask the user whether to skip the `# Project` heading so the name is not repeated. If they say the logo has the name, omit the heading.
 4. Before replacing `README.md`, tell the user you will overwrite it and get their OK. Keep a copy of the old text in the conversation so useful facts are not lost.
 5. Rewrite the README in the chosen layout. Keep true facts from the old README, drop stale or wrong claims, and keep the license and credits.
 6. Run the checks at the end of this file.
@@ -85,4 +85,5 @@ Before you finish:
 2. Every relative link and image path exists.
 3. The package manager step follows the rule above.
 4. The style matches the chosen layout: style 1 has a logo and/or demo at the top; style 2 has no hero image.
-5. If you overwrote an old README, tell the user what changed and what you dropped.
+5. If the style 1 logo already contains the project name, the `# Project` heading is omitted (unless the user asked to keep it).
+6. If you overwrote an old README, tell the user what changed and what you dropped.
