@@ -11,7 +11,7 @@ Build the page in this order. Drop any section that has no real content.
 ### 1. Header block
 
 - Centered logo or banner at the top. Use the image file in the repo with a relative path. If there is a light and a dark logo, use `<picture>` with `prefers-color-scheme`.
-- Project name as the heading.
+- Project name as the heading. If the logo already contains the project name (a wordmark logo), ask the user whether to keep or skip this heading. If the logo has the name, skip the heading so the name is not repeated.
 - One-line pitch: what it is, who it is for, and why it is different. Plain words, no hype.
 - A short badge row, two to five badges. Only real ones: license, CI status, latest release, docs, chat. Each badge links to the real target.
 - Optional row of anchor links: Install, Features, Docs.
@@ -60,3 +60,4 @@ Build the page in this order. Drop any section that has no real content.
 - Every image gets real alt text. Every asset path is relative and exists in the repo.
 - The demo must show something the project actually does. Do not use stock images or unrelated screenshots.
 - If the project has a logo but no demo, use the logo header and skip the demo section. That still counts as style 1.
+- If the logo already includes the project name, omit the `# <Project>` heading and start straight with the pitch. Ask the user when unsure.
