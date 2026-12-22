@@ -1,6 +1,6 @@
 ---
 name: readme-restyle-skill
-description: Write a project's first basic README, or restyle an existing README into one of two layouts. Style 1 is a showcase with a logo and/or demo (banner, badges, screenshots, quick start); style 2 is a plain text-first README. Use when the user asks to write a README for a project, rewrite or restyle an existing README, apply the showcase or plain style, or fix the install instructions.
+description: Write a project's first basic README, or restyle an existing README into one of two layouts. Style 1 is a showcase with a logo and/or demo (logo at top, demo below the title and short description, badges, quick start); style 2 is a plain text-first README. Use when the user asks to write a README for a project, rewrite or restyle an existing README, apply the showcase or plain style, or fix the install instructions.
 ---
 
 # README writer
@@ -43,7 +43,7 @@ When the user wants to restyle, rewrite, or finish a README:
 2. Pick the style. If the user already said style 1 or style 2, use it. Otherwise ask:
    - **Style 1, showcase:** for a project with a logo and/or a demo (screenshot, GIF, video). Layout in `references/style-1-showcase.md`.
    - **Style 2, plain:** for a project with no demo. Text-first layout in `references/style-2-plain.md`.
-3. For style 1, confirm the assets exist in the repo (or are already linked in the old README). If there is no logo and no demo, tell the user what is missing. Do not invent images or hotlink unrelated ones. Offer style 2 instead. If the logo already contains the project name (for example a wordmark logo), ask the user whether to skip the `# Project` heading so the name is not repeated. If they say the logo has the name, omit the heading.
+3. For style 1, confirm the assets exist in the repo (or are already linked in the old README). If there is no logo and no demo, tell the user what is missing. Do not invent images or hotlink unrelated ones. Offer style 2 instead. In style 1, only the logo goes at the top; the demo always goes below the title and the short description, or in the item table when the project is a set of items that each have a preview. If the logo already contains the project name (for example a wordmark logo), ask the user whether to skip the `# Project` heading so the name is not repeated. If they say the logo has the name, omit the heading.
 4. Before replacing `README.md`, tell the user you will overwrite it and get their OK. Keep a copy of the old text in the conversation so useful facts are not lost.
 5. Rewrite the README in the chosen layout. Keep true facts from the old README, drop stale or wrong claims, and keep the license and credits.
 6. Run the checks at the end of this file.
@@ -84,6 +84,6 @@ Before you finish:
 1. Every command in the README appears in the repo or runs as written.
 2. Every relative link and image path exists.
 3. The package manager step follows the rule above.
-4. The style matches the chosen layout: style 1 has a logo and/or demo at the top; style 2 has no hero image.
+4. The style matches the chosen layout: style 1 puts only the logo (if present) at the top, with the demo below the title and short description or in the item table for a set of items with one preview each; style 2 has no hero image.
 5. If the style 1 logo already contains the project name, the `# Project` heading is omitted (unless the user asked to keep it).
 6. If you overwrote an old README, tell the user what changed and what you dropped.

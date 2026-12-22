@@ -14,7 +14,7 @@ The skill runs in two moments.
 
 1. **Project start.** Ask for a basic README. The skill reads the repo and writes a short starting README.
 2. **Project end.** Ask to restyle the README and pick a style. The skill rewrites the existing README and asks before replacing the file.
-   - **Style 1, showcase:** for projects with a logo and/or demo. Banner or logo at top, badges, screenshot or GIF, quick start. Based on repos like `gofiber/fiber` and `commaai/openpilot`.
+   - **Style 1, showcase:** for projects with a logo and/or demo. Logo at top, badges, demo below the title and short description (or in the item table for a set of items that each have a preview), quick start. Based on repos like `gofiber/fiber` and `commaai/openpilot`.
    - **Style 2, plain:** for projects with no demo. Text-first, no hero image. Based on repos like `openai/plugins` and `obra/superpowers`.
 
 Both styles:
