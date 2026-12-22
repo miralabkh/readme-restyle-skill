@@ -28,7 +28,6 @@ When the user asks for a README for a new or simple project:
 1. Read the current README if one exists. If it has real content, use Mode 2 instead.
 2. Write a short `README.md` with only what is true today:
    - Project name and a one-line description.
-   - Status (for example "early development", "concept, not built yet").
    - What it does and the problem it solves.
    - How to run it, using only commands that exist. If nothing runs yet, say so.
    - The package manager step, using the rule below.
@@ -75,6 +74,7 @@ Examples:
 - Use only badges that point to something real: CI workflow, license, released version, docs.
 - Use relative links for files in the repo, and make sure every linked path exists.
 - Give every image real alt text.
+- No status line in the README.
 - No unfinished notes, TODOs, or "Open questions" sections in the final README.
 
 ## Final checks
