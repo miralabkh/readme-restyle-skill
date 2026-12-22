@@ -2,8 +2,6 @@
 
 A Claude Code skill that writes a project's first README, then restyles it into a showcase or plain layout.
 
-**Status:** v1 implementation.
-
 ## About
 
 Most READMEs are written at the last minute for the author, not the reader. This skill writes them for the reader: it checks the repo so every claim is real, tells the reader how to get the package manager, and picks a layout that fits the project.
